@@ -45,12 +45,8 @@ while change:
             if len(first[nt]) != old:
                 change = True
 
-
-# Start symbol gets $
 start = list(grammar.keys())[0]
 follow[start].add('$')
-
-# Calculate FOLLOW sets
 change = True
 
 while change:
@@ -77,7 +73,7 @@ while change:
                         change = True
 
 
-# Display result
+
 print("\nFIRST Sets:")
 
 for nt in grammar:
